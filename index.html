@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surya Cherukuri</title>
+<meta name="description" content="Surya Cherukuri, software engineer. I build AI agents, GPU systems and backend services.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Surya Cherukuri">
+<meta property="og:description" content="Software engineer. I build AI agents, GPU systems and backend services.">
+<meta property="og:url" content="https://suryacherukuri999.github.io/">
+<meta property="og:image" content="https://suryacherukuri999.github.io/photo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f5fbf'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3ESC%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #fbfaf8;
+    --surface: #ffffff;
+    --text: #1f2328;
+    --muted: #5b6168;
+    --line: #e6e3de;
+    --accent: #1f5fbf;
+    --tag: #f2f0ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1216;
+      --surface: #161a20;
+      --text: #e8e6e3;
+      --muted: #a3a8ae;
+      --line: #272d36;
+      --accent: #84b2ff;
+      --tag: #1f242c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 800px; margin: 0 auto; padding: 56px 24px 40px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+  .hero { display: flex; gap: 28px; align-items: center; }
+  .hero img {
+    width: 136px; height: 136px; flex: none;
+    border-radius: 50%; object-fit: cover;
+    border: 3px solid var(--surface);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .14);
+  }
+  h1 { font-size: 2.15rem; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .role { font-size: 1.12rem; margin: 0 0 4px; }
+  .where { color: var(--muted); margin: 0 0 14px; font-size: .97rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+  .links a {
+    display: inline-block; padding: 6px 15px;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: var(--surface); color: var(--text); font-size: .94rem;
+  }
+  .links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+  .numbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 40px 0 0; }
+  .numbers div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 15px; }
+  .numbers b { display: block; font-size: 1.4rem; line-height: 1.2; }
+  .numbers span { display: block; margin-top: 4px; color: var(--muted); font-size: .86rem; line-height: 1.4; }
+
+  section { margin-top: 52px; }
+  h2 {
+    margin: 0 0 16px; font-size: .84rem; font-weight: 650;
+    text-transform: uppercase; letter-spacing: .08em; color: var(--muted);
+  }
+  section > p { margin: 0 0 12px; }
+
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; margin-bottom: 16px; }
+  .card .top { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; flex-wrap: wrap; }
+  .card h3 { margin: 0; font-size: 1.2rem; }
+  .card .when { color: var(--muted); font-size: .9rem; white-space: nowrap; }
+  .card .what { color: var(--muted); margin: 2px 0 12px; }
+  .card p { margin: 0 0 10px; }
+  .card ul { margin: 0; padding-left: 20px; }
+  .card li { margin: 5px 0; }
+  .card .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .card .tags li { margin: 0; padding: 2px 9px; border-radius: 6px; background: var(--tag); color: var(--muted); font-size: .84rem; }
+  .card .repo { display: inline-block; margin-top: 12px; font-size: .94rem; }
+
+  .school { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; flex-wrap: wrap; padding: 14px 0; border-top: 1px solid var(--line); }
+  .school:last-child { border-bottom: 1px solid var(--line); }
+  .school b { display: block; }
+  .school span { color: var(--muted); }
+  .school .when { color: var(--muted); font-size: .9rem; white-space: nowrap; }
+
+  .skills { display: grid; gap: 12px; }
+  .skills div { display: grid; grid-template-columns: 230px 1fr; gap: 12px; }
+  .skills b { font-weight: 600; }
+
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+
+  @media (max-width: 680px) {
+    main { padding: 32px 16px 32px; }
+    .hero { flex-direction: column; align-items: flex-start; gap: 18px; }
+    .hero img { width: 108px; height: 108px; }
+    h1 { font-size: 1.8rem; }
+    .numbers { grid-template-columns: repeat(2, 1fr); }
+    .card { padding: 18px; }
+    .skills div { grid-template-columns: 1fr; gap: 2px; }
+  }
+  @media print {
+    body { background: #fff; color: #000; font-size: 12pt; }
+    .card, .numbers div { break-inside: avoid; }
+    .links a { border: 0; padding: 0 8px 0 0; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <header class="hero">
+    <img src="photo.jpg" alt="Photo of Surya Cherukuri" width="136" height="136">
+    <div>
+      <h1>Surya Cherukuri</h1>
+      <p class="role">Software engineer. I build AI agents, GPU systems and backend services.</p>
+      <p class="where">Bryan, Texas. Open to full-time software and AI engineering roles, and happy to relocate.</p>
+      <ul class="links">
+        <li><a href="mailto:suryacherukuri999@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/suryacherukuri">LinkedIn</a></li>
+        <li><a href="https://github.com/suryacherukuri999">GitHub</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="numbers">
+    <div><b>3.5 years</b><span>of C/C++ at Samsung, running on 500K+ devices</span></div>
+    <div><b>Up to 5.52x</b><span>faster PyTorch training with my AI agent, AgenticTorch</span></div>
+    <div><b>Up to 4.68x</b><span>faster training of several models on one GPU with Maestro</span></div>
+    <div><b>15</b><span>open-source pull requests, one merged into PyTorch-YOLOv3</span></div>
+  </div>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I spent 3.5 years at Samsung writing production C and C++ software for smart refrigerators, used on more than 500,000 devices.</p>
+    <p>In 2024 I started my master's in computer science at Texas A&amp;M, and I finished it in May 2026. As a research assistant, I worked on how several deep learning models can share the memory of one GPU. After that I built AgenticTorch, an AI agent that finds slow PyTorch training code, fixes it, and tests every change on a GPU.</p>
+    <p>I'm now looking for a full-time role in software or AI engineering.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="card">
+      <div class="top">
+        <h3>AgenticTorch</h3>
+        <span class="when">Research, Aug 2026 to Oct 2026</span>
+      </div>
+      <p class="what">An AI agent that finds and fixes slow PyTorch training code.</p>
+      <p>As part of my AI-agent research at Texas A&amp;M, I built AgenticTorch, an LLM agent that made PyTorch training up to 5.52x faster in 14 of 15 popular open-source repos, and PyTorch-YOLOv3 (7.4K GitHub stars) merged one of its fixes. It tests every change on a GPU before keeping it, so unlike one-shot LLM fixes, it never broke or slowed down training.</p>
+      <ul>
+        <li>On x-transformers, a training step went from 701 ms to 127 ms.</li>
+        <li>On PointNet++, the agent traced 1,280 CPU-GPU syncs per step to one line of code. It replaced a 640-iteration loop with a custom Triton kernel, and training got 4.89x faster.</li>
+        <li>Across the 15 repos, the average speedup was 2.36x. One-shot fixes from the same LLM got 1.92x, and 3 of them made training worse.</li>
+        <li>I opened 15 pull requests. PyTorch-YOLOv3 merged one, and the pytorch-wgan maintainer took two of my changes within 6 hours.</li>
+      </ul>
+      <ul class="tags"><li>Python</li><li>PyTorch</li><li>LLM agents</li><li>GPU profiling</li></ul>
+      <a class="repo" href="https://github.com/suryacherukuri999/agentictorch">github.com/suryacherukuri999/agentictorch</a>
+    </article>
+
+    <article class="card">
+      <div class="top">
+        <h3>Maestro</h3>
+        <span class="when">Texas A&amp;M research, Sep 2024 to Dec 2025</span>
+      </div>
+      <p class="what">GPU memory management for training several deep learning models at once.</p>
+      <p>I built Maestro, a C++ and PyTorch GPU memory-management system that improved concurrent multi-model training performance by up to 4.68x on a single NVIDIA A100 GPU. It helps multiple models share limited GPU memory more efficiently instead of slowing down heavily when memory pressure increases.</p>
+      <ul>
+        <li>Up to 4.68x faster than CUDA Unified Virtual Memory, and 2.45x faster on average.</li>
+        <li>It splits GPU memory by how much activation memory each model needs. Compared with an even split, run time went down 10% and GPU use went up 15%.</li>
+        <li>An ILP solver, written with PuLP, picks which tensors to move to CPU memory when GPU memory runs short. It was up to 1.27x faster than using the memory split alone.</li>
+        <li>Tested on 11 CNN and Transformer models, including ResNet, Inception-v4, Pythia, GPT-Neo and OPT.</li>
+      </ul>
+      <ul class="tags"><li>C++</li><li>PyTorch</li><li>CUDA</li><li>PuLP</li></ul>
+    </article>
+
+    <article class="card">
+      <div class="top">
+        <h3>TrainQueue</h3>
+      </div>
+      <p class="what">A distributed scheduler for ML training jobs.</p>
+      <p>I built TrainQueue, a distributed ML training job scheduler using Kafka, PostgreSQL, Redis, Spring Boot, and Kubernetes. I designed it to recover from worker crashes and safely handle duplicate Kafka messages using retries, heartbeats, a transactional outbox, and idempotent consumers.</p>
+      <ul>
+        <li>REST APIs to submit, prioritize, cancel and watch jobs, with placement based on the resources each job needs.</li>
+        <li>A React and TypeScript dashboard shows live job status, logs and loss curves, sent through Redis pub/sub and a Node.js WebSocket gateway.</li>
+        <li>Runs on Kubernetes, with Docker and CI/CD.</li>
+      </ul>
+      <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>PostgreSQL</li><li>Redis</li><li>Kubernetes</li><li>React</li></ul>
+      <a class="repo" href="https://github.com/suryacherukuri999/trainqueue">github.com/suryacherukuri999/trainqueue</a>
+    </article>
+
+    <article class="card">
+      <div class="top">
+        <h3>Federated Multimodal RAG</h3>
+      </div>
+      <p class="what">Search over PDF text and images spread across several machines.</p>
+      <p>I built a federated multimodal RAG system that searches PDF text and images across multiple machines and sends only the most relevant results to the LLM. I designed a two-stage image retrieval flow that fetches images only from the top-ranked nodes, reducing unnecessary data transfer while still allowing the system to keep working if a node goes down.</p>
+      <ul class="tags"><li>Python</li><li>Flask</li><li>FAISS</li><li>Sentence Transformers</li><li>OpenCLIP</li></ul>
+      <a class="repo" href="https://github.com/suryacherukuri999/Multimodal-RAG">github.com/suryacherukuri999/Multimodal-RAG</a>
+    </article>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <article class="card">
+      <div class="top">
+        <h3>Samsung R&amp;D Institute India</h3>
+        <span class="when">Jan 2021 to Aug 2024</span>
+      </div>
+      <p class="what">Software Engineer, Noida, India</p>
+      <ul>
+        <li>Wrote production C/C++ software for smart refrigerators, used on more than 500,000 devices.</li>
+        <li>Built Wi-Fi chipset features that handle SmartThings commands, such as temperature setpoint and power control. They use the OCF protocol and talk to the appliance hardware over UART.</li>
+        <li>Wrote libcheck and GoogleTest unit tests for core modules, with more than 90% code coverage.</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <div class="top">
+        <h3>Texas A&amp;M University</h3>
+        <span class="when">Sep 2024 to Dec 2025</span>
+      </div>
+      <p class="what">Graduate Research Assistant, College Station, Texas</p>
+      <ul>
+        <li>Research on GPU memory management for training several deep learning models at the same time on one NVIDIA A100. This is the Maestro project above.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="school">
+      <div><b>Texas A&amp;M University</b><span>M.S. in Computer Science</span></div>
+      <span class="when">Aug 2024 to May 2026</span>
+    </div>
+    <div class="school">
+      <div><b>Indian Institute of Technology Kharagpur</b><span>B.Tech in Electronics and Electrical Communication Engineering</span></div>
+      <span class="when">Jul 2016 to Apr 2020</span>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><b>Languages and frameworks</b><span>Python, C/C++, Java, Go, TypeScript, JavaScript, SQL, Spring Boot, React, Node.js</span></div>
+      <div><b>GPU and machine learning</b><span>PyTorch, CUDA, LLMs, RAG, FAISS, vector search, performance optimization</span></div>
+      <div><b>Backend and distributed systems</b><span>REST APIs, microservices, Kafka, Redis, PostgreSQL, MongoDB, GraphQL</span></div>
+      <div><b>Cloud and DevOps</b><span>AWS, Docker, Kubernetes, CI/CD, Jenkins, Linux, Git, Datadog</span></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>The best way to reach me is email: <a href="mailto:suryacherukuri999@gmail.com">suryacherukuri999@gmail.com</a>. You can also find me on <a href="https://www.linkedin.com/in/suryacherukuri">LinkedIn</a> and <a href="https://github.com/suryacherukuri999">GitHub</a>.</p>
+  </section>
+
+  <footer>Surya Cherukuri, 2026</footer>
+
+</main>
+</body>
+</html>
